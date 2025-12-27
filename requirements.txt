@@ -1,0 +1,7 @@
+requests
+telebot
+openai
+deep_translator
+pytz
+python-dotenv
+pydub
